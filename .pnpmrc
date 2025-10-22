@@ -1,0 +1,21 @@
+
+# Use the default public npm registry
+registry=https://registry.npmjs.org/
+
+# Ensure exact versions are saved in package.json (no ^ or ~)
+save-exact=true
+
+# Automatically install peer dependencies (helps with React/Next deps)
+auto-install-peers=true
+
+# Make pnpm behave more like npm/yarn when linking node_modules
+node-linker=hoisted
+
+# Enable strict lockfile mode (fail if lockfile is out of sync)
+strict-peer-dependencies=true
+
+# Improve performance for CI installs
+prefer-offline=true
+
+# Store pnpm cache in a centralized location
+store-dir=~/.pnpm-store
